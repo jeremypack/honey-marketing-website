@@ -1,10 +1,10 @@
-# Golden Harvest Honey - Marketing Website
+# Pluckly Honey - Marketing Website
 
-A modern, responsive marketing website for Golden Harvest Honey, a family-owned local honey producer. This website showcases their premium honey collection, sustainable beekeeping practices, and provides visitors with information about their products and farm stand location.
+A modern, responsive marketing website for Pluckly Honey, a family-owned local honey producer. This website showcases their premium honey collection, sustainable beekeeping practices, and provides visitors with information about their products and farm stand location.
 
 ## 🍯 About the Project
 
-Golden Harvest Honey represents three generations of beekeeping excellence, bringing pure, natural honey from family-owned apiaries since 1952. This website serves as their digital storefront and information hub for customers interested in locally sourced, sustainably harvested honey.
+Pluckly Honey represents three generations of beekeeping excellence, bringing pure, natural honey from family-owned apiaries since 1952. This website serves as their digital storefront and information hub for customers interested in locally sourced, sustainably harvested honey.
 
 ## ✨ Features
 
@@ -187,6 +187,6 @@ Potential improvements for the website:
 
 ---
 
-**Golden Harvest Honey** - Bringing you the purest local honey since 1952 🍯
+**Pluckly Honey** - Bringing you the purest local honey since 1952 🍯
 
 *Built with ❤️ for local honey producers everywhere*
